@@ -1,10 +1,12 @@
+import { Link } from "react-router";
+
 export default function App() {
     
   return (
       
       <div>
         
-        <h1>Bienvenue !</h1>
+        <Link to="/Martin" ><h1>Bienvenue !</h1> </Link> 
       
       </div>
     
