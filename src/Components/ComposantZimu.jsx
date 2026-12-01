@@ -1,3 +1,5 @@
+import '../Zimu.css'
+
 export default function ComposantZimu() {
     
   return (

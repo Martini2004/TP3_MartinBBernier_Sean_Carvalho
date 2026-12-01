@@ -1,3 +1,5 @@
+import '../Sean.css'
+
 export default function ComposantSean() {
     
   return (
