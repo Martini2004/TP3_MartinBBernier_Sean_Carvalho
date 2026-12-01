@@ -1,0 +1,34 @@
+body {
+    background-color: #000000;
+    margin: 0;
+}
+
+.Endroits {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+
+.Endroits img {
+  width: 90%;
+  height: auto;
+  padding: 10px;
+}
+
+.PaysageGaspe {
+    margin: 0;
+    background-image:url(../images/Gaspesie.png);
+    height: 800px;
+    background-repeat: no-repeat;
+}
+
+.PaysageSaoMiguel {
+    background-image:url(../images/SaoMiguelPaysage.png);
+    height: 800px;
+}
+
+.PaysageTianjin {
+    background-image:url(../images/TianjinPaysage.png);
+    height: 800px;
+}
