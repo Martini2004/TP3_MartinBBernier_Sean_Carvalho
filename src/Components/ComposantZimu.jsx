@@ -11,6 +11,7 @@ export default function ComposantZimu() {
   // liste des animations
   const histoireRef = useRef();
   const riverRef = useRef();
+  const boatRef = useRef();
   const architectureRef = useRef();
   const foodRef = useRef();
   const modernRef = useRef();
@@ -37,6 +38,41 @@ export default function ComposantZimu() {
         start: "top 85%"
       }
     });
+
+    //bateau
+    if (window.innerWidth > 768) {
+
+    // Animation pour ordinateur
+    gsap.fromTo(
+     boatRef.current, {x: -200}, {
+      x: window.innerWidth,
+      ease: "none",
+      scrollTrigger: {
+        trigger: riverRef.current,
+        start: "top bottom",
+        end: "+=2500",
+        scrub: 1
+      }
+    }
+   );
+
+   } else {
+
+   // Animation pour mobile
+   gsap.fromTo(
+    boatRef.current, {x: -100}, {
+      x: window.innerWidth,
+      ease: "none",
+      scrollTrigger: {
+        trigger: riverRef.current,
+        start: "top bottom",
+        end: "+=1000",
+        scrub: 1
+       }
+     }
+   );
+
+   }
 
     //apparition de la gastronomie
     gsap.from(foodRef.current, {
@@ -126,7 +162,6 @@ export default function ComposantZimu() {
 
       </section>
 
-
       {/* fleuve */}
 
       <section className="zimu-river" ref={riverRef}>
@@ -142,6 +177,30 @@ export default function ComposantZimu() {
           Depuis des siècles, il joue un rôle important dans
           le transport et le commerce.
         </p>
+
+        <div className="zimu-river-container">
+
+          <img
+           className="zimu-river-image"
+           src="images/haihe_tianjin.webp"
+          alt="Le fleuve Haihe"
+          />
+
+          <div className="zimu-boat" ref={boatRef}>
+           <img
+           className="zimu-boat-image"
+           src="images/bateau1.png"
+           alt="Bateau"
+           />
+
+           <img
+           className="zimu-boat-reflection"
+           src="images/bateau1.png"
+           alt="relfection"
+           />
+          </div>
+
+        </div>
 
       </section>
 

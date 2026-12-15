@@ -3,7 +3,9 @@
 .zimu-page {
   background: rgb(255, 246, 195);
   color: black;
-  
+    padding-left: 0;
+  padding-right: 0;
+  padding-bottom: 0;
   width: 100%;
   min-height: 100vh;
   overflow: hidden;
@@ -35,7 +37,8 @@ body {
 }
 
 .zimu-page section {
-  padding: 100px 24px;
+  padding: 100px 0px;
+  
 }
 
 .zimu-description {
@@ -154,20 +157,49 @@ body {
 
 .zimu-river {
   background: rgb(27, 99, 89);
-  min-height: 100vh;
+
+  padding-left: 0;
+  padding-right: 0;
+  padding-bottom: 0;
 }
 
 .zimu-river .zimu-chapter {
-  color: black;
+  color: white;
 }
 
-.zimu-water {
+.zimu-river-image {
+  display: block;
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  object-position: center bottom;
+  margin: 0;
+}
+
+.zimu-boat {
+  position: absolute;
+  width: 13%;
+  bottom: 30px;
+  left: 0;
+}
+
+.zimu-boat-image {
+  display: block;
+  width: 100%;
+}
+
+.zimu-boat-reflection {
+  display: block;
+  width: 100%;
+  transform: scaleY(-1);
+  opacity: 0.8;
+  filter: blur(1px);
+}
+
+.zimu-river-container {
   position: relative;
-  min-height: 280px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-size: 130px 55px;
+  overflow: hidden;
+  margin-top: 40px;
 }
 
 /* batiment */
