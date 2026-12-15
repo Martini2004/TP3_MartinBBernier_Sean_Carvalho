@@ -1,3 +1,230 @@
+/* TRAVAIL DE MARTIN */
+
+
+/* Style général */
+
 body {
-    background-color: rgb(0, 0, 0);
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f1e7;
+}
+
+/* Header */
+
+.HeaderGaspe {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #254b38;
+    color: white;
+    padding: 10px 25px;
+}
+
+.HeaderGaspe a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Bannière Gaspé */
+
+.HeroGaspe {
+    background-image: linear-gradient(
+    rgba(0, 0, 0, 0.3),
+    rgba(0, 0, 0, 0.3)
+    ), url("../images/GaspeArrierePlan.jpg");
+
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    text-align: center;
+}
+
+.HeroGaspe h1 {
+    font-size: 8rem;
+    margin: 0;
+}
+
+.HeroGaspe p {
+    font-size: 1.25rem;
+}
+
+
+/* Section découverte */
+
+.DecouverteGaspe {
+    text-align: center;
+    padding: 40px 20px;
+    color: #254b38;
+}
+
+.DecouverteGaspe h2 {
+    font-size: 2rem;
+}
+
+/* Boutons des catégories */
+
+.Categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.Categories button {
+    background-color: #254b38;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.Categories button:hover,
+.Categories button:focus-visible {
+    background-color: #315d70;
+}
+
+
+
+/* Images des catégories */
+
+.ContenuGaspe img {
+    width: 100%;
+    max-width: 1200px;
+    border-radius: 15px;
+    margin-top: 30px;
+    height: 650px;
+    object-fit: cover;
+}
+
+
+/* Section des chiffres */
+
+.ChiffresGaspe {
+    background-color: #254b38;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.CartesChiffres {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.CartesChiffres div {
+    background-color: #f4f1e7;
+    color: #254b38;
+    border-radius: 15px;
+    padding: 25px;
+    flex: 1;
+    min-width: 200px;
+    max-width: 350px;
+}
+
+.CartesChiffres h3 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.ChiffresGaspe h2 {
+    font-size: 2rem;
+}
+
+.CartesChiffres h4 {
+    font-size: 1.25rem;
+    margin: 15px 0;
+}
+
+.CartesChiffres p {
+    line-height: 1.6;
+}
+
+/* Section des incontournables */
+
+.Incontournables {
+    text-align: center;
+    padding: 40px 5%;
+    color: #254b38;
+}
+
+.GalerieGaspe {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.GalerieGaspe div {
+    flex: 1;
+    min-width: 250px;
+    max-width: 500px;
+}
+
+.GalerieGaspe img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.GalerieGaspe img:hover {
+    transform: scale(1.03);
+}
+
+/* Descriptions des lieux touristiques */
+
+.GalerieGaspe h3 {
+    font-size: 1.5rem;
+}
+
+.GalerieGaspe p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    padding: 0 15px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #254b38;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* Adaptation aux petits écrans */
+
+@media (max-width: 768px) {
+
+    .HeroGaspe h1 {
+        font-size: 3rem;
+    }
+
+    .ContenuGaspe img {
+        height: 220px;
+    }
+
+    .ContenuGaspe h3 {
+        font-size: 2.5rem;
+    }
+
+    .Categories {
+        gap: 10px;
+    }
+
+    .Categories button {
+        padding: 10px 15px;
+    }
 }
