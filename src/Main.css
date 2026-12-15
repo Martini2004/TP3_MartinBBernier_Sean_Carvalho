@@ -16,14 +16,6 @@ body {
     height: auto;
 }
 
-/* Conteneur des trois destinations */
-
-.Endroits {
-    display: flex;
-    gap: 8px;
-    padding: 8px;
-}
-
 /* Configuration commune des paysages */
 
 .PaysageGaspe,
