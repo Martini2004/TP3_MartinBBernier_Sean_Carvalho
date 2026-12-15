@@ -15,9 +15,10 @@ export default function FoodCardZimu(props) {
 
       <button className="zimu-food-button" onClick={cliquer}>
         
-        <span className="zimu-food-emoji">
-          {props.emoji}
-        </span>
+        <img
+           className="zimu-food-image"
+           src={props.image}
+        />
 
         <strong>
           {props.name}

@@ -66,7 +66,7 @@ export default function ComposantZimu() {
       scrollTrigger: {
         trigger: riverRef.current,
         start: "top bottom",
-        end: "+=1000",
+        end: "+=2500",
         scrub: 1
        }
      }
@@ -225,7 +225,8 @@ export default function ComposantZimu() {
 
             <div>
 
-              <span>🏛️</span>
+              <img className="udado"
+              src="images/udadao.jpg"/>
 
               <h3>Five Great Avenues</h3>
 
@@ -238,7 +239,8 @@ export default function ComposantZimu() {
 
             <div>
 
-              <span>🏘️</span>
+              <img className="italien"
+              src="images/tianjin italien.jpeg"/>
 
               <h3>Italian Style Town</h3>
 
@@ -251,7 +253,8 @@ export default function ComposantZimu() {
 
             <div>
 
-              <span>🏯</span>
+              <img className="zimu-antique"
+              src="images/vieux tianjin.jpg"/>
 
               <h3>Ancient Culture Street</h3>
 
@@ -288,21 +291,21 @@ export default function ComposantZimu() {
           <div className="zimu-food-list">
 
             <FoodCardZimu
-              emoji="🥟"
-              name="Goubuli"
-              chinese="狗不理"
-              description="Des brioches farcies et cuites à la vapeur, emblématiques de Tianjin."
+             image="images/gobuli.jpg"
+             name="Goubuli"
+             chinese="狗不理"
+             description="Des brioches farcies."
             />
 
             <FoodCardZimu
-              emoji="🌯"
+              image="images/guozi.jpg"
               name="Jianbing Guozi"
               chinese="煎饼果子"
               description="Une crêpe salée garnie, très populaire au petit-déjeuner."
             />
 
             <FoodCardZimu
-              emoji="🥨"
+              image="images/mahua.png"
               name="Mahua"
               chinese="麻花"
               description="Une spécialité de pâte torsadée et frite, à la texture croustillante."
