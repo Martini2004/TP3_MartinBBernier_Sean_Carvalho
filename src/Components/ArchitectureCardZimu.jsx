@@ -2,10 +2,10 @@ import { useState } from "react";
 
 export default function ArchitectureCardZimu(props) {
 
-  const [opened, setOpened] = useState(false);
+  const [ouvert, setOuvert] = useState(false);
 
-  function handleClick() {
-    setOpened((prev) => !prev);
+  function Clicked() {
+    setOuvert((prev) => !prev);
   }
 
   return (
@@ -13,13 +13,13 @@ export default function ArchitectureCardZimu(props) {
 
       <button
         className="zimu-architecture-button"
-        onClick={handleClick}
+        onClick={Clicked}
       >
-        {!opened && "En savoir plus"}
-        {opened && "Fermer"}
+        {!ouvert && "En savoir plus"}
+        {ouvert && "Fermer"}
       </button>
 
-      {opened && (
+      {ouvert && (
         <p className="zimu-architecture-description">
           {props.description}
         </p>

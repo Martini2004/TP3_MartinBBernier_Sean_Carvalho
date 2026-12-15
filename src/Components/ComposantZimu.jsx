@@ -40,7 +40,7 @@ export default function ComposantZimu() {
       }
     });
 
-    //bateau
+    //bateau (Il faut recharger la page pour que l'animation adapte au nouveau taille d'écran.)
     if (window.innerWidth > 768) {
 
     // Animation pour ordinateur
@@ -131,7 +131,6 @@ export default function ComposantZimu() {
 
       </section>
 
-
       {/* Histoire */}
 
       <section className="zimu-history" id="zimu-history">
@@ -168,7 +167,7 @@ export default function ComposantZimu() {
       <section className="zimu-river" ref={riverRef}>
 
         <p className="zimu-chapter">
-          CHAPITRE 02 — AU FIL DE L'EAU
+          AU FIL DE L'EAU
         </p>
 
         <h2>Le fleuve Haihe</h2>
@@ -232,13 +231,12 @@ export default function ComposantZimu() {
               <h3>Les Cinq Grands Boulevards</h3>
 
               <p>
-                Un quartier connu pour ses bâtiments
-                historiques de style européen. <br/>Zimu a passé les premiers années de sa vie ici.
+                Un quartier connu pour ses bâtiments historiques de style européen. <br/>Zimu a passé les premiers années de sa vie ici.
               </p>
 
               <ArchitectureCardZimu
-  description="Ce quartier historique rassemble de nombreuses villas construites au début du XXe siècle. On y retrouve des influences britanniques, françaises, italiennes et allemandes qui témoignent du passé international de Tianjin."
-/>
+               description="Wudadao est l'un des quartiers historiques les plus emblématiques de Tianjin. Son histoire est étroitement liée à la présence des puissances étrangères en Chine au début du XXe siècle. Après l'ouverture de Tianjin au commerce international en 1860, plusieurs pays occidentaux y établissent des concessions. Le quartier se développe principalement dans l'ancienne concession britannique, françaises, italiennes et allemandes, où de nombreuses villas et demeures prestigieuses sont construites dans les années 1920 et 1930."
+               />
 
             </div>
 
@@ -250,9 +248,12 @@ export default function ComposantZimu() {
               <h3>Quartier italien</h3>
 
               <p>
-                Des rues et des bâtiments qui rappellent
-                l'architecture italienne.
+                Des rues et des bâtiments qui rappellent l'architecture italienne.
               </p>
+
+              <ArchitectureCardZimu
+               description="Le quartier italien de Tianjin, également appelé « Italian Style Town », trouve ses origines en 1902, lorsque l'Italie obtient une concession territoriale dans la ville, à la suite de l'ouverture forcée de Tianjin aux puissances étrangères. Pendant plusieurs décennies, ce quartier devient un centre de vie italienne en Chine, avec ses villas élégantes, ses bâtiments administratifs, ses églises et ses places inspirées des villes européennes."
+               />
 
             </div>
 
@@ -264,9 +265,12 @@ export default function ComposantZimu() {
               <h3>Quartier de culture antique</h3>
 
               <p>
-                Une rue consacrée aux traditions,
-                à l'artisanat et à la culture chinoise.
+                Une rue consacrée aux traditions, à l'artisanat et à la culture chinoise.
               </p>
+
+              <ArchitectureCardZimu
+               description="Avec ses bâtiments d'architecture classique, ses portes sculptées, ses lanternes rouges, ses temples et ses nombreuses boutiques artisanales, cette rue témoigne du riche patrimoine culturel de la ville. Autour du célèbre temple Tianhou, on découvre un univers de traditions, de gastronomie locale et d'artisanat chinois, offrant une véritable immersion dans la culture populaire chinoise."
+               />
 
             </div>
 
@@ -289,8 +293,7 @@ export default function ComposantZimu() {
           <h2>Les saveurs de Tianjin</h2>
 
           <p className="zimu-description">
-            Une visite de Tianjin ne serait pas complète
-            sans découvrir ses spécialités culinaires.
+            Une visite de Tianjin ne serait pas complète sans découvrir ses spécialités culinaires.
           </p>
 
           <div className="zimu-food-list">
@@ -299,21 +302,30 @@ export default function ComposantZimu() {
              image="images/gobuli.jpg"
              name="Goubuli"
              chinese="狗不理"
-             description="Créés en 1858 à Tianjin, les Goubuli sont de célèbres petits pains farcis et cuits à la vapeur. Leur pâte moelleuse renferme traditionnellement une garniture de viande de porc juteuse et savoureuse. Reconnaissables à leurs nombreux plis réalisés à la main, ils représentent aujourd'hui l'un des symboles culinaires les plus emblématiques de la ville."
+             description="Créés en 1858 à Tianjin, les Goubuli sont de célèbres petits pains farcis et cuits à la vapeur. 
+             Leur pâte moelleuse renferme traditionnellement une garniture de viande de porc juteuse et savoureuse. 
+             Reconnaissables à leurs nombreux plis réalisés à la main, ils représentent aujourd'hui l'un des symboles culinaires 
+             les plus emblématiques de la ville."
             />
 
             <FoodCardZimu
               image="images/guozi.jpg"
               name="Jianbing Guozi"
               chinese="煎饼果子"
-              description="Le Jianbing Guozi est une spécialité incontournable des rues de Tianjin, particulièrement appréciée au petit-déjeuner. Cette fine crêpe salée est préparée à partir de farine de haricots mungo, puis garnie d'œuf, de sauce, d'oignons verts et d'une pâte frite croustillante. Son mélange de textures et de saveurs en fait un véritable classique de la cuisine de rue locale."
+              description="Le Jianbing Guozi est une spécialité incontournable des rues de Tianjin, particulièrement appréciée au 
+              petit-déjeuner. Cette fine crêpe salée est préparée à partir de farine de haricots mungo, puis garnie d'œuf, de sauce, 
+              d'oignons verts et d'une pâte frite croustillante. Son mélange de textures et de saveurs en fait un véritable 
+              classique de la cuisine de rue locale."
             />
 
             <FoodCardZimu
               image="images/mahua.png"
               name="Mahua"
               chinese="麻花"
-              description="Le Mahua est une pâtisserie traditionnelle chinoise reconnaissable à sa forme torsadée et à sa couleur dorée. Frit jusqu'à devenir croustillant, il offre une saveur légèrement sucrée. Tianjin est particulièrement célèbre pour ses Mahua de la 18e Rue, dont la recette est devenue une véritable spécialité locale. Ils sont également très populaires comme souvenirs gourmands auprès des visiteurs."
+              description="Le Mahua est une pâtisserie traditionnelle chinoise reconnaissable à sa forme torsadée et à sa couleur dorée. 
+              Frit jusqu'à devenir croustillant, il offre une saveur légèrement sucrée. Tianjin est particulièrement célèbre pour 
+              ses Mahua de la 18e Rue, dont la recette est devenue une véritable spécialité locale. 
+              Ils sont également très populaires comme souvenirs gourmands auprès des visiteurs."
             />
 
           </div>
@@ -345,7 +357,7 @@ export default function ComposantZimu() {
   <div className="zimu-panorama">
     <img
       src="images/tianjin large.jpg"
-      alt="Panorama de Tianjin"
+      alt="Panorama Tianjin"
     />
   </div>
 
