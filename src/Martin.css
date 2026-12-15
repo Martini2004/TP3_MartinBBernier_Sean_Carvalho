@@ -1,3 +1,134 @@
+/* Style général */
+
 body {
-    background-color: rgb(0, 0, 0);
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f1e7;
+}
+
+/* Header */
+
+.HeaderGaspe {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #254b38;
+    color: white;
+    padding: 10px 25px;
+}
+
+.HeaderGaspe a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Bannière Gaspé */
+
+.HeroGaspe {
+    background-image: linear-gradient(
+    rgba(0, 0, 0, 0.3),
+    rgba(0, 0, 0, 0.3)
+    ), url("../images/GaspeArrierePlan.jpg");
+
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    text-align: center;
+}
+
+.HeroGaspe h1 {
+    font-size: 8rem;
+    margin: 0;
+}
+
+.HeroGaspe p {
+    font-size: 1.25rem;
+}
+
+
+/* Section découverte */
+
+.DecouverteGaspe {
+    text-align: center;
+    padding: 40px 20px;
+    color: #254b38;
+}
+
+.DecouverteGaspe h2 {
+    font-size: 2rem;
+}
+
+/* Boutons des catégories */
+
+.Categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.Categories button {
+    background-color: #254b38;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.Categories button:hover,
+.Categories button:focus-visible {
+    background-color: #427e91;
+}
+
+/* Footer */
+
+footer {
+    background-color: #254b38;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Images des catégories */
+
+.ContenuGaspe img {
+    width: 100%;
+    max-width: 1200px;
+    border-radius: 15px;
+    margin-top: 30px;
+    height: 650px;
+    object-fit: cover;
+}
+
+
+/* Adaptation aux petits écrans */
+@media (max-width: 768px) {
+
+    .HeroGaspe h1 {
+        font-size: 3rem;
+    }
+
+    .ContenuGaspe img {
+        height: 220px;
+    }
+
+    .ContenuGaspe h3 {
+        font-size: 2.5rem;
+    }
+
+    .Categories {
+        gap: 10px;
+    }
+
+    .Categories button {
+        padding: 10px 15px;
+    }
 }
