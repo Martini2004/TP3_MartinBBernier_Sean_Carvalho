@@ -1,3 +1,5 @@
+/* Style général */
+
 body {
     background-color: #000000;
     margin: 0;
@@ -40,11 +42,11 @@ body {
 /* Images de fond */
 
 .PaysageGaspe {
-    background-image: url(../images/Gaspesie.png);
+    background-image: url(../images/Gaspesie.jpg);
 }
 
 .PaysageSaoMiguel {
-    background-image: url(../images/SaoMiguelPaysage.png);
+    background-image: url(../images/SaoMiguelPaysage.jpg);
 }
 
 .PaysageTianjin {

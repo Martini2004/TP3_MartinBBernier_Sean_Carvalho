@@ -88,14 +88,7 @@ body {
     background-color: #427e91;
 }
 
-/* Footer */
 
-footer {
-    background-color: #254b38;
-    color: white;
-    text-align: center;
-    padding: 15px;
-}
 
 /* Images des catégories */
 
@@ -109,7 +102,107 @@ footer {
 }
 
 
+/* Section des chiffres */
+
+.ChiffresGaspe {
+    background-color: #254b38;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.CartesChiffres {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.CartesChiffres div {
+    background-color: #f4f1e7;
+    color: #254b38;
+    border-radius: 15px;
+    padding: 25px;
+    flex: 1;
+    min-width: 200px;
+    max-width: 350px;
+}
+
+.CartesChiffres h3 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.ChiffresGaspe h2 {
+    font-size: 2rem;
+}
+
+.CartesChiffres h4 {
+    font-size: 1.25rem;
+    margin: 15px 0;
+}
+
+.CartesChiffres p {
+    line-height: 1.6;
+}
+
+/* Section des incontournables */
+
+.Incontournables {
+    text-align: center;
+    padding: 40px 5%;
+    color: #254b38;
+}
+
+.GalerieGaspe {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.GalerieGaspe div {
+    flex: 1;
+    min-width: 250px;
+    max-width: 500px;
+}
+
+.GalerieGaspe img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.GalerieGaspe img:hover {
+    transform: scale(1.03);
+}
+
+/* Descriptions des lieux touristiques */
+
+.GalerieGaspe h3 {
+    font-size: 1.5rem;
+}
+
+.GalerieGaspe p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    padding: 0 15px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #254b38;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
 /* Adaptation aux petits écrans */
+
 @media (max-width: 768px) {
 
     .HeroGaspe h1 {
