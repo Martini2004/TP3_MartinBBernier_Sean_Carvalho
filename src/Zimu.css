@@ -1,3 +1,309 @@
+/* variable et base */
+
+.zimu-page {
+  background: rgb(255, 246, 195);
+  color: black;
+  
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  text-align: center;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
 body {
-    background-color: rgb(160, 89, 89);
+  margin: 0;
+}
+
+.zimu-page * {
+  box-sizing: border-box;
+}
+
+.zimu-page h1, .zimu-page h2, .zimu-page h3 {
+  line-height: 1.15;
+  font-weight: 600;
+}
+
+.zimu-page h2 {
+  font-size: clamp(36px, 6vw, 65px);
+  margin: 20px 0;
+}
+
+.zimu-page h3 {
+  font-size: 28px;
+}
+
+.zimu-page section {
+  padding: 100px 24px;
+}
+
+.zimu-description {
+  max-width: 650px;
+  margin: 25px auto;
+  font-size: clamp(18px, 2vw, 22px);
+}
+
+.zimu-chapter, .zimu-eyebrow {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.zimu-chapter {
+  color: rgb(194, 73, 73);
+  margin-bottom: 30px;
+}
+
+.zimu-note {
+  font-size: 16px;
+  font-style: italic;
+  margin-top: 35px;
+}
+
+.zimu-big-emoji {
+  font-size: clamp(90px, 15vw, 160px);
+  line-height: 1.3;
+  margin: 25px 0;
+}
+
+/* intro */
+
+.zimu-page .zimu-hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 90px 20px 30px;
+}
+
+.zimu-home {
+  position: absolute;
+  top: 25px;
+  left: 30px;
+  color: black;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.zimu-home:hover {
+  color: rgb(194, 73, 73);
+}
+
+.zimu-eyebrow {
+  color: rgb(194, 73, 73);
+}
+
+.zimu-hero h1 {
+  font-size: clamp(35px, 6vw, 70px);
+  margin: 10px 0;
+}
+
+.zimu-hero h1 span {
+  display: block;
+  font-size: clamp(85px, 15vw, 180px);
+  color: rgb(194, 73, 73);
+  line-height: 1;
+}
+
+.zimu-chinese {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.zimu-city {
+  display: block;
+  width: 100%;
+  max-width: 1000px;
+  margin: 25px auto 0;
+}
+
+.zimu-scroll {
+  color: black;
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 25px;
+}
+
+.zimu-scroll span {
+  display: block;
+  font-size: 32px;
+}
+
+/* histoire */
+
+.zimu-history {
+  background: white;
+  min-height: 90vh;
+  display: grid;
+  place-items: center;
+}
+
+.zimu-page .zimu-year {
+  font-size: clamp(110px, 22vw, 240px);
+  color: rgb(194, 73, 73);
+  margin: 0;
+  line-height: 1;
+}
+
+/* riviere */
+
+.zimu-river {
+  background: rgb(27, 99, 89);
+  min-height: 100vh;
+}
+
+.zimu-river .zimu-chapter {
+  color: black;
+}
+
+.zimu-water {
+  position: relative;
+  min-height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: 130px 55px;
+}
+
+/* batiment */
+
+.zimu-architecture {
+  background: #F5E8D2;
+}
+
+.zimu-buildings {
+  max-width: 1000px;
+  margin: 60px auto 0;
+  display: grid;
+  gap: 35px;
+}
+
+.zimu-buildings span {
+  display: block;
+  font-size: clamp(65px, 9vw, 110px);
+}
+
+.zimu-buildings h3 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.zimu-buildings p {
+  font-size: 17px;
+}
+
+/* cuisine */
+
+.zimu-food {
+  background: yellow;
+}
+
+.zimu-food-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 950px;
+  margin: 60px auto 0;
+  gap: 30px;
+  align-items: start;
+}
+
+.zimu-food-item {
+  min-width: 0;
+}
+
+.zimu-food-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 20px 10px;
+  border: none;
+  background: transparent;
+  color: black;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.zimu-food-button:hover {
+  background: #d4d000;
+}
+
+.zimu-food-emoji {
+  display: block;
+  font-size: clamp(65px, 10vw, 120px);
+  line-height: 1.5;
+}
+
+.zimu-food-button strong {
+  font-family: "Fredoka", sans-serif;
+  font-size: 25px;
+}
+
+.zimu-food-chinese {
+  color: rgb(194, 73, 73);
+  font-size: 20px;
+  margin: 5px 0;
+}
+
+.zimu-food-hint {
+  font-size: 14px;
+  opacity: 0.75;
+}
+
+.zimu-food-description {
+  background: wheat;
+  border-radius: 15px;
+  padding: 20px;
+  font-size: 17px;
+}
+
+/* aujourd'hui*/
+
+.zimu-modern {
+  background: #DCE8DE;
+  min-height: 80vh;
+  display: grid;
+  place-items: center;
+}
+
+/* fin */
+
+.zimu-ending {
+  background: rgb(243, 192, 98);
+  min-height: 85vh;
+  display: grid;
+  place-items: center;
+}
+
+.zimu-ending h2 {
+  color: rgb(194, 73, 73);
+}
+
+.zimu-button {
+  display: inline-block;
+  padding: 14px 30px;
+  margin-top: 25px;
+  border: 2px solid var(--ink);
+  border-radius: 40px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 4px 0 var(--ink);
+  transition: transform 0.2s;
+}
+
+.zimu-button:hover {
+  transform: translateY(-3px);
+}
+
+.zimu-footer {
+  background: var(--yellow);
+  padding: 25px;
+  font-size: 14px;
 }
